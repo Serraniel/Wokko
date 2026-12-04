@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.5.2](https://github.com/Serraniel/Wokko/compare/v0.5.1...v0.5.2) (2026-12-04)
+
+
+### Dependencies
+
+* bump @lucide/svelte from 1.77.0 to 1.83.0 in /frontend ([#176](https://github.com/Serraniel/Wokko/issues/176)) ([8e35160](https://github.com/Serraniel/Wokko/commit/8e351604b5888f8f3347b438e7f8c4414fdbfb47))
+* bump @lucide/svelte from 1.83.0 to 1.84.0 in /frontend ([#180](https://github.com/Serraniel/Wokko/issues/180)) ([95e3064](https://github.com/Serraniel/Wokko/commit/95e306402271b55d5c41cae1b09681d68c13d953))
+* bump @sveltejs/kit from 3.2.0 to 3.4.0 in /frontend ([#168](https://github.com/Serraniel/Wokko/issues/168)) ([dca8e73](https://github.com/Serraniel/Wokko/commit/dca8e7378c49df3af56c575db51134ca4732febf))
+* bump @sveltejs/kit from 3.4.0 to 3.4.1 in /frontend ([#177](https://github.com/Serraniel/Wokko/issues/177)) ([21c5178](https://github.com/Serraniel/Wokko/commit/21c5178c457734b05fca38d31a0cd27b81509218))
+* bump @sveltejs/vite-plugin-svelte from 7.3.1 to 7.3.2 in /frontend ([#172](https://github.com/Serraniel/Wokko/issues/172)) ([fbe7cea](https://github.com/Serraniel/Wokko/commit/fbe7ceaeab65782db9779e5234e570684eb66fbb))
+* bump github.com/modelcontextprotocol/go-sdk from 1.8.0 to 1.9.0 in /backend ([#171](https://github.com/Serraniel/Wokko/issues/171)) ([031847b](https://github.com/Serraniel/Wokko/commit/031847b5c6fbcd5ccf1644aeb79e5c2187624663))
+* bump svelte from 5.58.0 to 5.59.2 in /frontend ([#173](https://github.com/Serraniel/Wokko/issues/173)) ([73e4c47](https://github.com/Serraniel/Wokko/commit/73e4c4780e0080453cd23ba39d659b989ed2ff81))
+
 ## [0.5.1](https://github.com/Serraniel/Wokko/compare/v0.5.0...v0.5.1) (2026-11-25)
 
 
