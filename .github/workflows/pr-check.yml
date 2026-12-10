@@ -13,9 +13,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      # Test with the Go that builds the release image, not the minimum in go.mod, so what
+      # ships is what was tested. Dependabot's base-image updates move both together.
+      - name: Go version of the image
+        id: go
+        run: |
+          version=$(sed -n 's/^FROM .*golang:\([0-9.]*\)-alpine.*/\1/p' Dockerfile)
+          if [ -z "$version" ]; then
+            echo "::error file=Dockerfile::No golang:<version>-alpine build stage found"
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-go@v7
         with:
-          go-version-file: backend/go.mod
+          go-version: ${{ steps.go.outputs.version }}
+          check-latest: true
           cache-dependency-path: backend/go.sum
       - uses: actions/setup-node@v7
         with:
