@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.5.3](https://github.com/Serraniel/Wokko/compare/v0.5.2...v0.5.3) (2026-12-11)
+
+
+### Dependencies
+
+* bump @fontsource-variable/inter from 5.3.0 to 5.3.1 in /frontend ([#191](https://github.com/Serraniel/Wokko/issues/191)) ([56787e3](https://github.com/Serraniel/Wokko/commit/56787e350285d746fcca0c76273308edbcb96e69))
+* bump @lucide/svelte from 1.84.0 to 1.88.0 in /frontend ([#190](https://github.com/Serraniel/Wokko/issues/190)) ([cfb9d6e](https://github.com/Serraniel/Wokko/commit/cfb9d6ee7a2d66b199dd91e1dd23f1b3d89ab292))
+* bump @sveltejs/kit from 3.4.1 to 3.5.0 in /frontend ([#189](https://github.com/Serraniel/Wokko/issues/189)) ([7716a25](https://github.com/Serraniel/Wokko/commit/7716a250a8b8267a03bee271f38603b7feed5540))
+* bump @sveltejs/kit from 3.5.0 to 3.5.1 in /frontend ([#194](https://github.com/Serraniel/Wokko/issues/194)) ([4bb35ce](https://github.com/Serraniel/Wokko/commit/4bb35ced9ddf482cab7e7e215cb8444871978c4e))
+* bump @sveltejs/vite-plugin-svelte from 7.3.2 to 7.3.3 in /frontend ([#186](https://github.com/Serraniel/Wokko/issues/186)) ([14ab613](https://github.com/Serraniel/Wokko/commit/14ab613308c15ddc5f812bc780df4c3a1de834dc))
+* bump github.com/modelcontextprotocol/go-sdk from 1.9.0 to 1.9.1 in /backend ([#193](https://github.com/Serraniel/Wokko/issues/193)) ([a4b0967](https://github.com/Serraniel/Wokko/commit/a4b096726686f337b30fa6c36fbd37d9d5358881))
+* bump golang.org/x/crypto from 0.59.0 to 0.60.0 in /backend ([#185](https://github.com/Serraniel/Wokko/issues/185)) ([7de1bfc](https://github.com/Serraniel/Wokko/commit/7de1bfc601c7aa93e633861cd2c89647a8b2b8c4))
+* bump modernc.org/sqlite from 1.63.0 to 1.64.0 in /backend ([#181](https://github.com/Serraniel/Wokko/issues/181)) ([78b3073](https://github.com/Serraniel/Wokko/commit/78b30731d99fc2d6e98f24692359dd8b73ecf301))
+* bump svelte from 5.59.2 to 5.60.2 in /frontend ([#187](https://github.com/Serraniel/Wokko/issues/187)) ([1fc6953](https://github.com/Serraniel/Wokko/commit/1fc6953956e87c9c82d52a7886d6c0fb54556d98))
+* bump vite from 8.3.8 to 8.4.1 in /frontend ([#182](https://github.com/Serraniel/Wokko/issues/182)) ([ca822f8](https://github.com/Serraniel/Wokko/commit/ca822f868eb96c1881fcf17ea916d0da262f8844))
+
 ## [0.5.2](https://github.com/Serraniel/Wokko/compare/v0.5.1...v0.5.2) (2026-12-04)
 
 
