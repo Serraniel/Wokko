@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.5.4](https://github.com/Serraniel/Wokko/compare/v0.5.3...v0.5.4) (2026-12-18)
+
+
+### Dependencies
+
+* bump @fontsource-variable/inter from 5.3.1 to 5.3.2 in /frontend ([#204](https://github.com/Serraniel/Wokko/issues/204)) ([7dfc4cd](https://github.com/Serraniel/Wokko/commit/7dfc4cd844a4388aae3619b53ed8ae3bcaf41353))
+* bump @lucide/svelte from 1.88.0 to 1.89.0 in /frontend ([#197](https://github.com/Serraniel/Wokko/issues/197)) ([56dc841](https://github.com/Serraniel/Wokko/commit/56dc84183a26ee6593dcd7d7874e626f561c5be6))
+* bump @lucide/svelte from 1.89.0 to 1.91.0 in /frontend ([#207](https://github.com/Serraniel/Wokko/issues/207)) ([75d90c9](https://github.com/Serraniel/Wokko/commit/75d90c95401efe4acb4d4315019e95ed61ebaf90))
+* bump @sveltejs/kit from 3.5.1 to 3.5.2 in /frontend ([#201](https://github.com/Serraniel/Wokko/issues/201)) ([7486dae](https://github.com/Serraniel/Wokko/commit/7486daea29b5740240c1a83fd49664495a10164a))
+* bump golang.org/x/image from 0.48.0 to 0.49.0 in /backend ([#200](https://github.com/Serraniel/Wokko/issues/200)) ([56ba040](https://github.com/Serraniel/Wokko/commit/56ba0408bb088a454e53450a24eaf35d83eca2bc))
+* bump golang.org/x/net from 0.63.0 to 0.65.0 in /backend ([#195](https://github.com/Serraniel/Wokko/issues/195)) ([3be2b70](https://github.com/Serraniel/Wokko/commit/3be2b704302f607e106002ed801521172f356366))
+* bump svelte from 5.60.2 to 5.61.0 in /frontend ([#205](https://github.com/Serraniel/Wokko/issues/205)) ([034bc4c](https://github.com/Serraniel/Wokko/commit/034bc4c216c73d58c83fc5edc814c39a89b103c8))
+* bump vite from 8.4.1 to 8.4.2 in /frontend ([#206](https://github.com/Serraniel/Wokko/issues/206)) ([e53c75a](https://github.com/Serraniel/Wokko/commit/e53c75a1104244102751771af751a3ad2c9ad3bc))
+* bump vite from 8.4.2 to 8.4.3 in /frontend ([#208](https://github.com/Serraniel/Wokko/issues/208)) ([f4c67a2](https://github.com/Serraniel/Wokko/commit/f4c67a207620c7670da7696197bba193c29741bf))
+
 ## [0.5.3](https://github.com/Serraniel/Wokko/compare/v0.5.2...v0.5.3) (2026-12-11)
 
 
