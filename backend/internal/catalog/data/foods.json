@@ -424,7 +424,9 @@
     "Porree",
     "Winterlauch",
     "Gemeiner Lauch",
-    "Spanischer Lauch"
+    "Spanischer Lauch",
+    "Fleischlauch",
+    "Porrei"
    ],
    "nutrients": {
     "1": 61,
@@ -699,7 +701,11 @@
     "table beet",
     "garden beet",
     "red beet",
-    "Beetroot"
+    "Beetroot",
+    "Beete",
+    "Rosa Bete",
+    "Rote Rübe",
+    "Rote Beete"
    ],
    "nutrients": {
     "1": 43,
@@ -731,7 +737,8 @@
     "string bean",
     "snap bean",
     "filet bean",
-    "fine bean"
+    "fine bean",
+    "french green bean"
    ],
    "nutrients": {
     "1": 31,
@@ -2939,6 +2946,9 @@
      "plural": "bay leaves"
     }
    },
+   "aliases": [
+    "Lorbeer"
+   ],
    "nutrients": {
     "1": 313,
     "2": 8.36,
@@ -4524,7 +4534,10 @@
    },
    "aliases": [
     "Frühstücksspeck",
-    "Bacon"
+    "Bacon",
+    "Schinkenspeck",
+    "Bratspeck",
+    "Schweinespeck"
    ],
    "nutrients": {
     "1": 393,
@@ -4535,7 +4548,8 @@
     "6": 0,
     "7": 13.66,
     "8": 1.878
-   }
+   },
+   "wikidata": "Q11106"
   },
   {
    "key": "food.bratwurst",
@@ -4751,6 +4765,14 @@
      "plural": "ketchup"
     }
    },
+   "aliases": [
+    "Ketschup",
+    "Tomatenketchup",
+    "catsup",
+    "tomato ketchup",
+    "Sos Coch",
+    "Catchup"
+   ],
    "nutrients": {
     "1": 101,
     "2": 0.1,
@@ -4760,7 +4782,8 @@
     "6": 0.3,
     "7": 1.04,
     "8": 2.268
-   }
+   },
+   "wikidata": "Q178143"
   },
   {
    "key": "food.mayonnaise",
@@ -4776,7 +4799,10 @@
     }
    },
    "aliases": [
-    "Mayo"
+    "Mayo",
+    "Majonaise",
+    "Majonäse",
+    "Majo"
    ],
    "nutrients": {
     "1": 680,
@@ -4787,7 +4813,8 @@
     "6": 0,
     "7": 0.96,
     "8": 1.588
-   }
+   },
+   "wikidata": "Q167893"
   },
   {
    "key": "food.jam",
