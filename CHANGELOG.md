@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.6.0](https://github.com/Serraniel/Wokko/compare/v0.5.4...v0.6.0) (2026-12-23)
+
+
+### Features
+
+* **ingredients:** more names for starter foods from Wikidata ([#174](https://github.com/Serraniel/Wokko/issues/174)) ([c34721f](https://github.com/Serraniel/Wokko/commit/c34721fa2ae1ad6360ac8e1c3c1a3ada88b3497d))
+
+
+### Dependencies
+
+* Bump @sveltejs/kit from 3.5.2 to 3.5.3 in /frontend ([#213](https://github.com/Serraniel/Wokko/issues/213)) ([bc6c010](https://github.com/Serraniel/Wokko/commit/bc6c010eaa4e19494de0123596eea508816c4bea))
+* Bump golang.org/x/crypto from 0.61.0 to 0.62.0 in /backend ([#209](https://github.com/Serraniel/Wokko/issues/209)) ([db54ce6](https://github.com/Serraniel/Wokko/commit/db54ce6165163a36363f2c205f05c47238c08256))
+* Bump vite from 8.4.3 to 8.4.4 in /frontend ([#210](https://github.com/Serraniel/Wokko/issues/210)) ([e12bfc0](https://github.com/Serraniel/Wokko/commit/e12bfc05fdb023b4f144342312958516b2468b63))
+
 ## [0.5.4](https://github.com/Serraniel/Wokko/compare/v0.5.3...v0.5.4) (2026-12-18)
 
 
