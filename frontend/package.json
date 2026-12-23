@@ -15,7 +15,7 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "playwright-core": "^1.66.0",
-    "svelte-check": "^4.8.0",
+    "svelte-check": "^4.8.1",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },
