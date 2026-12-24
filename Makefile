@@ -18,8 +18,8 @@ build:
 
 generate: sqlc types
 
-sqlc: ## Regenerates database code from backend/internal/store/queries.
-	docker run --rm -u "$$(id -u):$$(id -g)" -v "$$PWD/backend":/src -w /src sqlc/sqlc:latest generate
+sqlc: ## Regenerates database code from backend/internal/store/queries. Pinned, so CI compares against what the committed code was made with.
+	docker run --rm -u "$$(id -u):$$(id -g)" -v "$$PWD/backend":/src -w /src sqlc/sqlc:1.31.1 generate
 
 types: ## Regenerates the frontend's API types from backend/internal/app/types.go.
 	cd backend && go run github.com/gzuidhof/tygo@latest generate
